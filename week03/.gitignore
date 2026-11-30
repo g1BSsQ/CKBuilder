@@ -1,0 +1,12 @@
+.fiber/
+.fiber-week03/
+alice/
+bob/
+ckb/
+fiber/
+fnn
+fnn-cli
+*.log
+*.pid
+.env
+.env.*
